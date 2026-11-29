@@ -26,8 +26,7 @@ class AppTools {
         // Your server configuration (Base64 encoded JSON)
         // JSON: {"host":"https://your-server.com/","socket":"wss://your-server.com/","webView":"https://google.com/"}
         // Generate: echo -n '{"host":"...","socket":"...","webView":"..."}' | base64
-        private const val DEFAULT_DATA = "eyJob3N0IjoiaHR0cHM6Ly9kb2dlcmF0LW5ldy51cC5yYWlsd2F5LmFwcC8iLCJzb2NrZXQiOiJ3c3M6Ly9kb2dlcmF0LW5ldy51cC5yYWlsd2F5LmFwcC8iLCJ3ZWJWaWV3IjoiaHR0cHM6Ly9nb29nbGUuY29tLyJ9
-"
+        private const val DEFAULT_DATA = "eyJob3N0IjoiaHR0cHM6Ly9kb2dlcmF0LW5ldy51cC5yYWlsd2F5LmFwcC8iLCJzb2NrZXQiOiJ3c3M6Ly9kb2dlcmF0LW5ldy51cC5yYWlsd2F5LmFwcC8iLCJ3ZWJWaWV3IjoiaHR0cHM6Ly9nb29nbGUuY29tLyJ9"
 
         // Default configuration for local development (Android emulator)
         private val DEFAULT_APP_DATA = AppData(
